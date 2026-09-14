@@ -65,7 +65,10 @@ addPsBtn.OnEvent("Click", callAddPS)
 LVPs.OnEvent("DoubleClick", LVPs_DoubleClick)
 removeServerbtn.OnEvent("Click", removeContentFromLVPs)
 placeid_edit.OnEvent('Change', updateValues)
-
+madHopperGui.OnEvent('Close', death)
+death(*){
+    ExitApp()
+}
 
 madHopperGui.Show()
 WinSetTransparent(100, "MadHopper")
@@ -211,3 +214,4 @@ rejoin(*){
     Run("roblox://placeId=" PLACE_ID "&gameInstanceId=" currentServer)
 }
 updateServers
+SetTimer(updateServers,60000)
