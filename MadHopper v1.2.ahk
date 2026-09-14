@@ -1,6 +1,6 @@
 #Requires AutoHotkey v2.0
 #Include libs\Jxon.ahk
-PLACE_ID := 1224212277
+PLACE_ID := 91355853256093
 api := "https://games.roblox.com/v1/games/" PLACE_ID "/servers/Public?limit=100"
 http := ComObject("WinHttp.WinHttpRequest.5.1")
 privateservers := Map()
@@ -33,7 +33,7 @@ removeServerbtn := madHopperGui.AddButton("X" X " Y" Y+H " W" W,"Remove server")
 madHopperGuiTabs.UseTab(3)
 placeid := madHopperGui.Add('Text',,'PLACE_ID :=')
 placeid.GetPos(&X, &Y, &W, &H)
-placeid_edit := madHopperGui.Add('Edit','X' X+W+6 ' Y' Y, 1224212277)
+placeid_edit := madHopperGui.Add('Edit','X' X+W+6 ' Y' Y, 91355853256093)
 
 
 PSfile := FileOpen("PrivateServers.json", "rw")
@@ -125,7 +125,7 @@ updateServers(*){
 }
 copyJobId(*){
     if(currentServer){
-        A_Clipboard := currentServer
+        A_Clipboard := '# Starfall server`n``````roblox://placeId=91355853256093&gameInstanceId=' currentServer '```````nMy joins are open if you playing on phone`nhttps://www.roblox.com/users/855327900`n Ends <t:' DateDiff(A_NowUTC, "19700101000000", "Seconds")+780 ':R>'
     }
 }
 quickJoin(LV, RowNumber){
